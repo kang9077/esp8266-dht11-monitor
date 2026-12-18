@@ -20,3 +20,7 @@ Arduino IDE，板型 NodeMCU 1.0 (ESP-12E)，Upload Speed 57600。
 
 ## 备注
 首次 GitHub 实操练习：完成 clone → add → commit → push 全流程。
+
+## 衍生版本：温湿度 + 超声波互动灯效 + 监测页
+
+`temp-distance-led/` 目录是在本项目基础上扩展的完整版：8 颗 WS2812 灯珠（高温红灯 / 低温绿灯 / 超声波随机彩灯）、HC-SR04 测距互动，以及每 2 秒自动刷新的 Web 监测页（支持热点和局域网访问）。详见 [temp-distance-led/README.md](temp-distance-led/README.md)。
