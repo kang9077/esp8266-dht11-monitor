@@ -38,6 +38,13 @@
 4. **HC-SR04**：Echo 是 5V 输出，ESP8266 引脚只耐 3.3V，必须经 1kΩ + 2kΩ 分压后再接 D2。
 5. 所有模块 GND 必须与开发板共地。
 
+### 硬件图纸（接线图 / PCB 打版图）
+
+- **接线图**：`hardware/wiring_diagram.svg`，浏览器直接打开，照着接线即可
+- **PCB 打版图**：`hardware/pcb/pcb_layout.svg`（100×70mm 载板顶视图）
+- **下单文件**：`hardware/pcb/ESP8266-Carrier-V1_gerber.zip`，直接上传嘉立创即可打样
+- 下单步骤、元件清单（BOM）、焊接顺序和板型注意（v2 窄版 / v3 宽版）见 `hardware/README.md`
+
 ### 3. 环境准备与烧录
 
 - 安装 Arduino IDE（或命令行 `arduino-cli`）。
@@ -105,6 +112,7 @@ arduino-cli compile --fqbn esp8266:esp8266:nodemcuv2 --upload -p COM3 ESP8266_Te
 - `ESP8266_TempDistance_LED.ino`：主固件（传感器、灯效、WiFi、Web 服务）
 - `web_page.h`：内嵌监测页面（不依赖外网资源，热点模式下也能完整显示）
 - `preview_ui.html`：本地模拟数据预览页，仅用于查看界面和自动刷新效果，非真机数据
+- `hardware/`：接线图 `wiring_diagram.svg`、PCB 打版图 `pcb/pcb_layout.svg`、制板压缩包 `pcb/ESP8266-Carrier-V1_gerber.zip`，说明见 `hardware/README.md`
 
 ## 可调参数
 

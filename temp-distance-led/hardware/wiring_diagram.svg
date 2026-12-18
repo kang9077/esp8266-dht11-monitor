@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1060" viewBox="0 0 1500 1060" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif">
+<rect width="1500" height="1060" fill="#f4f6fa"/>
+<text x="60.0" y="52.0" font-size="26" fill="#14213a" text-anchor="start" font-weight="700" >ESP8266 温湿度 + 超声波互动灯效 · 接线图</text>
+<text x="60.0" y="82.0" font-size="13.2" fill="#5a6a84" text-anchor="start" font-weight="normal" >固件 v2.1 ｜ D4=DHT11 DATA · D1=状态 LED · D6=WS2812 DIN · D2=Echo（经 1k/2k 分压）· D5=HC-SR04 Trig ｜ 板卡：NodeMCU v2（ESP-12E，30 针）</text>
+<rect x="460" y="96" width="280" height="564" rx="18" fill="#13233e" stroke="#0a1628" stroke-width="3"/>
+<path d="M 566.0 124.0 L 572.0 102.0 L 584.0 122.0 L 596.0 102.0 L 608.0 122.0 L 620.0 102.0 L 632.0 122.0 L 634.0 124.0" fill="none" stroke="#cbd5e1" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600.0" y="136.0" font-size="11" fill="#94a3b8" text-anchor="middle" font-weight="normal" >ESP-12E 天线</text>
+<text x="476.0" y="156.0" font-size="15.5" fill="#ffffff" text-anchor="start" font-weight="700" >ESP8266 NodeMCU</text>
+<text x="476.0" y="174.0" font-size="10.5" fill="#9fb3d1" text-anchor="start" font-weight="normal" >ESP-12E · 30 针 · USB 供电/烧录</text>
+<rect x="568" y="654" width="64" height="26" rx="4" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+<text x="600.0" y="694.0" font-size="11.5" fill="#5a6a84" text-anchor="middle" font-weight="normal" >Micro-USB（5V 供电 / 烧录）</text>
+<circle cx="498.0" cy="194.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<circle cx="702.0" cy="194.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<text x="514.0" y="198.0" font-size="11" fill="#7f93b3" text-anchor="start" font-weight="normal" >A0</text>
+<text x="686.0" y="198.0" font-size="11" fill="#7f93b3" text-anchor="end" font-weight="normal" >D0</text>
+<circle cx="498.0" cy="222.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<circle cx="702.0" cy="222.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<circle cx="702" cy="222" r="10" fill="none" stroke="#16a34a" stroke-width="2.2"/>
+<text x="514.0" y="226.0" font-size="11" fill="#7f93b3" text-anchor="start" font-weight="normal" >RSV</text>
+<text x="686.0" y="226.0" font-size="11" fill="#ffffff" text-anchor="end" font-weight="700" >D1</text>
+<circle cx="498.0" cy="250.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<circle cx="702.0" cy="250.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<circle cx="702" cy="250" r="10" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+<text x="514.0" y="254.0" font-size="11" fill="#7f93b3" text-anchor="start" font-weight="normal" >RSV</text>
+<text x="686.0" y="254.0" font-size="11" fill="#ffffff" text-anchor="end" font-weight="700" >D2</text>
+<circle cx="498.0" cy="278.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<circle cx="702.0" cy="278.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<text x="514.0" y="282.0" font-size="11" fill="#7f93b3" text-anchor="start" font-weight="normal" >SD3</text>
+<text x="686.0" y="282.0" font-size="11" fill="#7f93b3" text-anchor="end" font-weight="normal" >D3</text>
+<circle cx="498.0" cy="306.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<circle cx="702.0" cy="306.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<circle cx="702" cy="306" r="10" fill="none" stroke="#7c3aed" stroke-width="2.2"/>
+<text x="514.0" y="310.0" font-size="11" fill="#7f93b3" text-anchor="start" font-weight="normal" >SD2</text>
+<text x="686.0" y="310.0" font-size="11" fill="#ffffff" text-anchor="end" font-weight="700" >D4</text>
+<circle cx="498.0" cy="334.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<circle cx="702.0" cy="334.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<circle cx="702" cy="334" r="10" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+<text x="514.0" y="338.0" font-size="11" fill="#7f93b3" text-anchor="start" font-weight="normal" >SD1</text>
+<text x="686.0" y="338.0" font-size="11" fill="#ffffff" text-anchor="end" font-weight="700" >3V3</text>
+<circle cx="498.0" cy="362.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<circle cx="702.0" cy="362.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<circle cx="702" cy="362" r="10" fill="none" stroke="#334155" stroke-width="2.2"/>
+<text x="514.0" y="366.0" font-size="11" fill="#7f93b3" text-anchor="start" font-weight="normal" >CMD</text>
+<text x="686.0" y="366.0" font-size="11" fill="#ffffff" text-anchor="end" font-weight="700" >GND</text>
+<circle cx="498.0" cy="390.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<circle cx="702.0" cy="390.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<circle cx="702" cy="390" r="10" fill="none" stroke="#0e7490" stroke-width="2.2"/>
+<text x="514.0" y="394.0" font-size="11" fill="#7f93b3" text-anchor="start" font-weight="normal" >SD0</text>
+<text x="686.0" y="394.0" font-size="11" fill="#ffffff" text-anchor="end" font-weight="700" >D5</text>
+<circle cx="498.0" cy="418.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<circle cx="702.0" cy="418.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<circle cx="702" cy="418" r="10" fill="none" stroke="#db2777" stroke-width="2.2"/>
+<text x="514.0" y="422.0" font-size="11" fill="#7f93b3" text-anchor="start" font-weight="normal" >CLK</text>
+<text x="686.0" y="422.0" font-size="11" fill="#ffffff" text-anchor="end" font-weight="700" >D6</text>
+<circle cx="498.0" cy="446.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<circle cx="702.0" cy="446.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<circle cx="498" cy="446" r="10" fill="none" stroke="#334155" stroke-width="2.2"/>
+<text x="514.0" y="450.0" font-size="11" fill="#ffffff" text-anchor="start" font-weight="700" >GND</text>
+<text x="686.0" y="450.0" font-size="11" fill="#7f93b3" text-anchor="end" font-weight="normal" >D7</text>
+<circle cx="498.0" cy="474.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<circle cx="702.0" cy="474.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<text x="514.0" y="478.0" font-size="11" fill="#7f93b3" text-anchor="start" font-weight="normal" >3V3</text>
+<text x="686.0" y="478.0" font-size="11" fill="#7f93b3" text-anchor="end" font-weight="normal" >D8</text>
+<circle cx="498.0" cy="502.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<circle cx="702.0" cy="502.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<text x="514.0" y="506.0" font-size="11" fill="#7f93b3" text-anchor="start" font-weight="normal" >EN</text>
+<text x="686.0" y="506.0" font-size="11" fill="#7f93b3" text-anchor="end" font-weight="normal" >RX</text>
+<circle cx="498.0" cy="530.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<circle cx="702.0" cy="530.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<text x="514.0" y="534.0" font-size="11" fill="#7f93b3" text-anchor="start" font-weight="normal" >RST</text>
+<text x="686.0" y="534.0" font-size="11" fill="#7f93b3" text-anchor="end" font-weight="normal" >TX</text>
+<circle cx="498.0" cy="558.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<circle cx="702.0" cy="558.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<circle cx="498" cy="558" r="10" fill="none" stroke="#334155" stroke-width="2.2"/>
+<text x="514.0" y="562.0" font-size="11" fill="#ffffff" text-anchor="start" font-weight="700" >GND</text>
+<text x="686.0" y="562.0" font-size="11" fill="#7f93b3" text-anchor="end" font-weight="normal" >GND</text>
+<circle cx="498.0" cy="586.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<circle cx="702.0" cy="586.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<circle cx="498" cy="586" r="10" fill="none" stroke="#ea580c" stroke-width="2.2"/>
+<text x="514.0" y="590.0" font-size="11" fill="#ffffff" text-anchor="start" font-weight="700" >VIN</text>
+<text x="686.0" y="590.0" font-size="11" fill="#7f93b3" text-anchor="end" font-weight="normal" >3V3</text>
+<path d="M 702.0 222.0 L 722.0 222.0 L 722.0 196.0 L 761.0 196.0" fill="none" stroke="#16a34a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="742.0" y="215.0" font-size="12.5" fill="#16a34a" text-anchor="start" font-weight="700" >D1</text>
+<rect x="761.0" y="184.0" width="78.0" height="24.0" rx="3" fill="#fffdf5" stroke="#334155" stroke-width="2.4"/>
+<path d="M 767.0 196.0 L 772.5 189.0 L 783.5 203.0 L 794.5 189.0 L 805.5 203.0 L 816.5 189.0 L 827.5 203.0 L 833.0 196.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="800.0" y="178.0" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="600" >R3 330Ω</text>
+<path d="M 839.0 196.0 L 866.0 196.0" fill="none" stroke="#16a34a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="879.0,183.0 879.0,209.0 905.0,196.0" fill="#f59e0b" stroke="#92400e" stroke-width="2"/>
+<line x1="906.0" y1="182.0" x2="906.0" y2="210.0" stroke="#92400e" stroke-width="3.4"/>
+<text x="940.0" y="176.0" font-size="11.5" fill="#475569" text-anchor="end" font-weight="600" >LED1 状态灯</text>
+<path d="M 907.0 196.0 L 995.0 196.0" fill="none" stroke="#334155" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="995.0" cy="196.0" r="5.0" fill="#334155"/>
+<line x1="995.0" y1="196.0" x2="995.0" y2="210.0" stroke="#334155" stroke-width="3"/>
+<line x1="980.0" y1="210.0" x2="1010.0" y2="210.0" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<line x1="986.0" y1="216.0" x2="1004.0" y2="216.0" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<line x1="991.0" y1="222.0" x2="999.0" y2="222.0" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<rect x="1118.0" y="270.0" width="216.0" height="126.0" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.2"/>
+<rect x="1120.0" y="272.0" width="212.0" height="122.0" rx="10" fill="#f0fdf4" stroke="#475569" stroke-width="2.2"/>
+<path d="M 1130.0 272.0 h 192.0 a10 10 0 0 1 10 10 v 22 h -212.0 v -22 a10 10 0 0 1 10 -10 z" fill="#dcfce7"/>
+<text x="1134.0" y="294.0" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700" >DHT11 温湿度模块</text>
+<text x="1318.0" y="293.0" font-size="11.5" fill="#475569" text-anchor="end" font-weight="normal" >3.3V 供电</text>
+<rect x="1232" y="312" width="72" height="58" rx="5" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.6"/>
+<rect x="1240" y="319" width="9" height="9" rx="1.5" fill="#94a3b8"/>
+<rect x="1252" y="319" width="9" height="9" rx="1.5" fill="#94a3b8"/>
+<rect x="1264" y="319" width="9" height="9" rx="1.5" fill="#94a3b8"/>
+<rect x="1276" y="319" width="9" height="9" rx="1.5" fill="#94a3b8"/>
+<rect x="1288" y="319" width="9" height="9" rx="1.5" fill="#94a3b8"/>
+<rect x="1240" y="331" width="9" height="9" rx="1.5" fill="#94a3b8"/>
+<rect x="1252" y="331" width="9" height="9" rx="1.5" fill="#94a3b8"/>
+<rect x="1264" y="331" width="9" height="9" rx="1.5" fill="#94a3b8"/>
+<rect x="1276" y="331" width="9" height="9" rx="1.5" fill="#94a3b8"/>
+<rect x="1288" y="331" width="9" height="9" rx="1.5" fill="#94a3b8"/>
+<rect x="1240" y="343" width="9" height="9" rx="1.5" fill="#94a3b8"/>
+<rect x="1252" y="343" width="9" height="9" rx="1.5" fill="#94a3b8"/>
+<rect x="1264" y="343" width="9" height="9" rx="1.5" fill="#94a3b8"/>
+<rect x="1276" y="343" width="9" height="9" rx="1.5" fill="#94a3b8"/>
+<rect x="1288" y="343" width="9" height="9" rx="1.5" fill="#94a3b8"/>
+<rect x="1240" y="355" width="9" height="9" rx="1.5" fill="#94a3b8"/>
+<rect x="1252" y="355" width="9" height="9" rx="1.5" fill="#94a3b8"/>
+<rect x="1264" y="355" width="9" height="9" rx="1.5" fill="#94a3b8"/>
+<rect x="1276" y="355" width="9" height="9" rx="1.5" fill="#94a3b8"/>
+<rect x="1288" y="355" width="9" height="9" rx="1.5" fill="#94a3b8"/>
+<text x="1268.0" y="384.0" font-size="11" fill="#475569" text-anchor="middle" font-weight="600" >DHT11</text>
+<circle cx="1120.0" cy="306.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<text x="1139.0" y="310.0" font-size="11.5" fill="#7c3aed" text-anchor="start" font-weight="700" >DATA</text>
+<circle cx="1120.0" cy="334.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<text x="1139.0" y="338.0" font-size="11.5" fill="#dc2626" text-anchor="start" font-weight="700" >3V3</text>
+<circle cx="1120.0" cy="362.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<text x="1139.0" y="366.0" font-size="11.5" fill="#334155" text-anchor="start" font-weight="700" >GND</text>
+<path d="M 702.0 306.0 L 1120.0 306.0" fill="none" stroke="#7c3aed" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="890.0" y="297.0" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="600" >D4 → DATA</text>
+<path d="M 702.0 334.0 L 1120.0 334.0" fill="none" stroke="#dc2626" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="890.0" y="325.0" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="600" >3V3 → VCC</text>
+<path d="M 702.0 362.0 L 1120.0 362.0" fill="none" stroke="#334155" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="890.0" y="353.0" font-size="12" fill="#334155" text-anchor="middle" font-weight="600" >GND → GND</text>
+<path d="M 702.0 250.0 L 1040.0 250.0 L 1040.0 160.0" fill="none" stroke="#2563eb" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="900.0" y="241.0" font-size="12.5" fill="#2563eb" text-anchor="middle" font-weight="700" >D2</text>
+<circle cx="1040.0" cy="160.0" r="5.0" fill="#2563eb"/>
+<text x="1040.0" y="114.0" font-size="11.5" fill="#2563eb" text-anchor="middle" font-weight="600" >分压节点</text>
+<rect x="946.0" y="148.0" width="78.0" height="24.0" rx="3" fill="#fffdf5" stroke="#334155" stroke-width="2.4"/>
+<path d="M 952.0 160.0 L 957.5 153.0 L 968.5 167.0 L 979.5 153.0 L 990.5 167.0 L 1001.5 153.0 L 1012.5 167.0 L 1018.0 160.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="985.0" y="140.0" font-size="12" fill="#334155" text-anchor="middle" font-weight="600" >R2 2kΩ</text>
+<path d="M 1024.0 160.0 L 1040.0 160.0" fill="none" stroke="#2563eb" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 946.0 160.0 L 918.0 160.0" fill="none" stroke="#334155" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="918.0" cy="160.0" r="5.0" fill="#334155"/>
+<line x1="918.0" y1="160.0" x2="918.0" y2="146.0" stroke="#334155" stroke-width="3"/>
+<line x1="903.0" y1="146.0" x2="933.0" y2="146.0" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<line x1="909.0" y1="140.0" x2="927.0" y2="140.0" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<line x1="914.0" y1="134.0" x2="922.0" y2="134.0" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<rect x="1061.0" y="148.0" width="78.0" height="24.0" rx="3" fill="#fffdf5" stroke="#334155" stroke-width="2.4"/>
+<path d="M 1067.0 160.0 L 1072.5 153.0 L 1083.5 167.0 L 1094.5 153.0 L 1105.5 167.0 L 1116.5 153.0 L 1127.5 167.0 L 1133.0 160.0" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="1100.0" y="140.0" font-size="12" fill="#334155" text-anchor="middle" font-weight="600" >R1 1kΩ</text>
+<path d="M 1040.0 160.0 L 1061.0 160.0" fill="none" stroke="#2563eb" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1139.0 160.0 L 1480.0 160.0 L 1480.0 648.0 L 1360.0 648.0" fill="none" stroke="#b45309" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1300.0" y="151.0" font-size="12" fill="#b45309" text-anchor="middle" font-weight="600" >ECHO 原始信号（5V）→ 分压 → D2</text>
+<rect x="1118.0" y="558.0" width="244.0" height="166.0" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2.2"/>
+<rect x="1120.0" y="560.0" width="240.0" height="162.0" rx="10" fill="#eff6ff" stroke="#475569" stroke-width="2.2"/>
+<path d="M 1130.0 560.0 h 220.0 a10 10 0 0 1 10 10 v 22 h -240.0 v -22 a10 10 0 0 1 10 -10 z" fill="#dbeafe"/>
+<text x="1134.0" y="582.0" font-size="14" fill="#0f172a" text-anchor="start" font-weight="700" >HC-SR04 超声波测距</text>
+<text x="1346.0" y="581.0" font-size="11.5" fill="#475569" text-anchor="end" font-weight="normal" >5V 供电</text>
+<circle cx="1182" cy="648" r="27" fill="#cbd5e1" stroke="#64748b" stroke-width="2.2"/>
+<circle cx="1182" cy="648" r="16" fill="#94a3b8" stroke="#64748b" stroke-width="1.4"/>
+<text x="1182.0" y="653.0" font-size="14" fill="#334155" text-anchor="middle" font-weight="700" >T</text>
+<circle cx="1270" cy="648" r="27" fill="#cbd5e1" stroke="#64748b" stroke-width="2.2"/>
+<circle cx="1270" cy="648" r="16" fill="#94a3b8" stroke="#64748b" stroke-width="1.4"/>
+<text x="1270.0" y="653.0" font-size="14" fill="#334155" text-anchor="middle" font-weight="700" >R</text>
+<text x="1226.0" y="695.0" font-size="10.5" fill="#64748b" text-anchor="middle" font-weight="normal" >Trig / Echo</text>
+<circle cx="1360.0" cy="600.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<text x="1345.0" y="604.0" font-size="11.5" fill="#1e3a8a" text-anchor="end" font-weight="700" >VCC</text>
+<circle cx="1360.0" cy="624.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<text x="1345.0" y="628.0" font-size="11.5" fill="#1e3a8a" text-anchor="end" font-weight="700" >TRIG</text>
+<circle cx="1360.0" cy="648.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<text x="1345.0" y="652.0" font-size="11.5" fill="#1e3a8a" text-anchor="end" font-weight="700" >ECHO</text>
+<circle cx="1360.0" cy="672.0" r="7" fill="#d9a441" stroke="#7a5a1a" stroke-width="1.4"/>
+<text x="1345.0" y="676.0" font-size="11.5" fill="#1e3a8a" text-anchor="end" font-weight="700" >GND</text>
+<path d="M 1360.0 600.0 L 1406.0 600.0" fill="none" stroke="#ea580c" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="1406.0" y1="600.0" x2="1406.0" y2="580.0" stroke="#ea580c" stroke-width="3.2"/>
+<rect x="1380.0" y="558.0" width="52" height="22" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+<text x="1406.0" y="574.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="700" >5V</text>
+<path d="M 702.0 390.0 L 1090.0 390.0 L 1090.0 524.0 L 1452.0 524.0 L 1452.0 624.0 L 1360.0 624.0" fill="none" stroke="#0e7490" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="900.0" y="381.0" font-size="12" fill="#0e7490" text-anchor="middle" font-weight="600" >D5 → TRIG</text>
+<path d="M 1360.0 672.0 L 1392.0 672.0" fill="none" stroke="#334155" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="1392.0" y1="672.0" x2="1392.0" y2="686.0" stroke="#334155" stroke-width="3"/>
+<line x1="1377.0" y1="686.0" x2="1407.0" y2="686.0" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<line x1="1383.0" y1="692.0" x2="1401.0" y2="692.0" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<line x1="1388.0" y1="698.0" x2="1396.0" y2="698.0" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<rect x="540" y="830" width="520" height="94" rx="8" fill="#111827" stroke="#030712" stroke-width="2.5"/>
+<text x="552.0" y="912.0" font-size="11.5" fill="#9ca3af" text-anchor="start" font-weight="normal" >WS2812 × 8 颗（DIN 输入在左端，DOUT→下一级）</text>
+<circle cx="580" cy="830" r="8" fill="#e5e7eb" stroke="#9ca3af" stroke-width="2"/>
+<circle cx="580" cy="830" r="3.5" fill="#111827"/>
+<text x="580.0" y="870.0" font-size="10.5" fill="#ea580c" text-anchor="middle" font-weight="700" >5V</text>
+<circle cx="620" cy="830" r="8" fill="#e5e7eb" stroke="#9ca3af" stroke-width="2"/>
+<circle cx="620" cy="830" r="3.5" fill="#111827"/>
+<text x="620.0" y="870.0" font-size="10.5" fill="#f472b6" text-anchor="middle" font-weight="700" >DIN</text>
+<circle cx="660" cy="830" r="8" fill="#e5e7eb" stroke="#9ca3af" stroke-width="2"/>
+<circle cx="660" cy="830" r="3.5" fill="#111827"/>
+<text x="660.0" y="870.0" font-size="10.5" fill="#334155" text-anchor="middle" font-weight="700" >GND</text>
+<rect x="704" y="848" width="38" height="38" rx="5" fill="rgb(243,75,75)" stroke="#000" stroke-width="1.5"/>
+<rect x="715" y="859" width="16" height="16" rx="2" fill="#ffffff" opacity="0.85"/>
+<rect x="748" y="848" width="38" height="38" rx="5" fill="rgb(243,176,75)" stroke="#000" stroke-width="1.5"/>
+<rect x="759" y="859" width="16" height="16" rx="2" fill="#ffffff" opacity="0.85"/>
+<rect x="792" y="848" width="38" height="38" rx="5" fill="rgb(209,243,75)" stroke="#000" stroke-width="1.5"/>
+<rect x="803" y="859" width="16" height="16" rx="2" fill="#ffffff" opacity="0.85"/>
+<rect x="836" y="848" width="38" height="38" rx="5" fill="rgb(109,243,75)" stroke="#000" stroke-width="1.5"/>
+<rect x="847" y="859" width="16" height="16" rx="2" fill="#ffffff" opacity="0.85"/>
+<rect x="880" y="848" width="38" height="38" rx="5" fill="rgb(75,243,142)" stroke="#000" stroke-width="1.5"/>
+<rect x="891" y="859" width="16" height="16" rx="2" fill="#ffffff" opacity="0.85"/>
+<rect x="924" y="848" width="38" height="38" rx="5" fill="rgb(75,243,243)" stroke="#000" stroke-width="1.5"/>
+<rect x="935" y="859" width="16" height="16" rx="2" fill="#ffffff" opacity="0.85"/>
+<rect x="968" y="848" width="38" height="38" rx="5" fill="rgb(75,142,243)" stroke="#000" stroke-width="1.5"/>
+<rect x="979" y="859" width="16" height="16" rx="2" fill="#ffffff" opacity="0.85"/>
+<rect x="1012" y="848" width="38" height="38" rx="5" fill="rgb(109,75,243)" stroke="#000" stroke-width="1.5"/>
+<rect x="1023" y="859" width="16" height="16" rx="2" fill="#ffffff" opacity="0.85"/>
+<line x1="580.0" y1="830.0" x2="580.0" y2="810.0" stroke="#ea580c" stroke-width="3.2"/>
+<rect x="554.0" y="788.0" width="52" height="22" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+<text x="580.0" y="804.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="700" >5V</text>
+<path d="M 660.0 830.0 L 660.0 812.0" fill="none" stroke="#334155" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="660.0" y1="812.0" x2="660.0" y2="798.0" stroke="#334155" stroke-width="3"/>
+<line x1="645.0" y1="798.0" x2="675.0" y2="798.0" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<line x1="651.0" y1="792.0" x2="669.0" y2="792.0" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<line x1="656.0" y1="786.0" x2="664.0" y2="786.0" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<path d="M 702.0 418.0 L 760.0 418.0 L 760.0 770.0 L 620.0 770.0 L 620.0 830.0" fill="none" stroke="#db2777" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="778.0" y="408.0" font-size="12" fill="#db2777" text-anchor="start" font-weight="600" >D6 → DIN</text>
+<line x1="438.0" y1="748.0" x2="438.0" y2="728.0" stroke="#ea580c" stroke-width="3.2"/>
+<rect x="412.0" y="706.0" width="52" height="22" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+<text x="438.0" y="722.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="700" >5V</text>
+<path d="M 438.0 748.0 L 438.0 776.0" fill="none" stroke="#ea580c" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="421" y1="776" x2="455" y2="776" stroke="#334155" stroke-width="4"/>
+<line x1="421" y1="786" x2="455" y2="786" stroke="#334155" stroke-width="4"/>
+<path d="M 438.0 786.0 L 438.0 806.0" fill="none" stroke="#334155" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="438.0" y1="806.0" x2="438.0" y2="820.0" stroke="#334155" stroke-width="3"/>
+<line x1="423.0" y1="820.0" x2="453.0" y2="820.0" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<line x1="429.0" y1="826.0" x2="447.0" y2="826.0" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<line x1="434.0" y1="832.0" x2="442.0" y2="832.0" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<text x="462.0" y="770.0" font-size="12" fill="#334155" text-anchor="start" font-weight="700" >C1 470µF</text>
+<text x="462.0" y="790.0" font-size="10.5" fill="#5a6a84" text-anchor="start" font-weight="normal" >长脚(+)接 5V</text>
+<path d="M 498.0 586.0 L 438.0 586.0" fill="none" stroke="#ea580c" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="438.0" y1="586.0" x2="438.0" y2="566.0" stroke="#ea580c" stroke-width="3.2"/>
+<rect x="412.0" y="544.0" width="52" height="22" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+<text x="438.0" y="560.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="700" >5V</text>
+<text x="438.0" y="612.0" font-size="11.5" fill="#ea580c" text-anchor="middle" font-weight="600" >VIN = USB 5V</text>
+<text x="60.0" y="944.0" font-size="12.6" fill="#475569" text-anchor="start" font-weight="normal" >说明：实心圆点 = 导线相连；线交叉但无圆点 = 不相连（本图已避免交叉）。所有“GND 符号”彼此相通，最终回到开发板 GND。</text>
+<text x="60.0" y="967.0" font-size="12.6" fill="#475569" text-anchor="start" font-weight="normal" >① 5V 全部取自开发板 VIN（USB 5V，约 500mA）；WS2812 8 颗亮度已在固件里限流，USB 供电可带。</text>
+<text x="60.0" y="990.0" font-size="12.6" fill="#475569" text-anchor="start" font-weight="normal" >② Echo 是 5V 输出，必须经 R1 1kΩ 串到节点、R2 2kΩ 节点到 GND，节点再进 D2（约 3.3V），否则会损伤 ESP8266。</text>
+<text x="60.0" y="1013.0" font-size="12.6" fill="#475569" text-anchor="start" font-weight="normal" >③ WS2812 电源两端并在 5V/GND 之间加 C1 470µF；DHT11 的 VCC 接 3.3V（不要接 5V），DATA 接 D4。</text>
+<text x="60.0" y="1036.0" font-size="12.6" fill="#475569" text-anchor="start" font-weight="normal" >④ 状态 LED：长脚（正极）接 D1，短脚（负极）串 R3 330Ω 到 GND；若接反不亮，把固件 STATUS_LED_ON 改成 LOW。</text>
+</svg>
