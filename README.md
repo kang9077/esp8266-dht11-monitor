@@ -17,3 +17,6 @@
 
 ## 烧录
 Arduino IDE，板型 NodeMCU 1.0 (ESP-12E)，Upload Speed 57600。
+
+## 备注
+首次 GitHub 实操练习：完成 clone → add → commit → push 全流程。
